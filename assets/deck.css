@@ -497,6 +497,33 @@ body {
   text-align: center;
 }
 
+/* 左圖右文 */
+.split-fig {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.split-fig img {
+  height: 640px;
+  width: auto;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.split-fig .rows {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.split-fig .card { font-size: 42px; padding: 30px 44px; }
+.split-fig .card h3 { margin-bottom: 6px; }
+
 /* 重點句 */
 .statement {
   flex: 1;
