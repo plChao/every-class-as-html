@@ -374,6 +374,235 @@ body {
   font-size: 44px;
 }
 
+/* 章句頁：原文＋白話 */
+.chapter {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  gap: 48px;
+}
+
+.yuanwen {
+  font-size: 62px;
+  font-weight: 600;
+  line-height: 1.85;
+  letter-spacing: .06em;
+}
+
+.yuanwen.m { font-size: 54px; }
+.yuanwen.l { font-size: 46px; line-height: 1.8; }
+.yuanwen.xl { font-size: 40px; line-height: 1.75; }
+
+.baihua {
+  padding-top: 28px;
+  border-top: 1px dashed var(--line);
+  font-family: var(--sans);
+  font-size: 30px;
+  line-height: 1.85;
+  color: var(--ink-soft);
+}
+
+.baihua.s { font-size: 26px; }
+
+.baihua::before {
+  content: "白話";
+  display: inline-block;
+  margin-right: 16px;
+  padding: 0 14px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  color: var(--accent);
+  font-size: .8em;
+  letter-spacing: .2em;
+  vertical-align: .1em;
+}
+
+/* 講解頁 */
+.lead {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  gap: 30px;
+  font-size: 48px;
+  line-height: 1.85;
+}
+
+.lead.s { font-size: 42px; }
+
+.lead .em {
+  margin-top: 16px;
+  font-size: 1.15em;
+  font-weight: 900;
+  color: var(--accent);
+}
+
+.quote-block {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  padding-left: 64px;
+  border-left: 8px solid var(--accent);
+  font-size: 52px;
+  line-height: 1.85;
+}
+
+.quote-block .by {
+  margin-top: 36px;
+  font-family: var(--sans);
+  font-size: 28px;
+  letter-spacing: .2em;
+  color: var(--accent);
+}
+
+.quote-block .by::before { content: "── "; }
+
+.cols {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 48px;
+  align-content: safe center;
+}
+
+.cols .card { font-size: 34px; padding: 40px 44px; }
+
+.cols .card .big-word {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 80px;
+  font-weight: 900;
+  line-height: 1.2;
+  color: var(--accent);
+}
+
+.cols .card .ref {
+  display: block;
+  margin-top: 14px;
+  font-family: var(--sans);
+  font-size: 26px;
+  color: var(--ink-soft);
+}
+
+.under {
+  margin-top: 40px;
+  font-size: 40px;
+  text-align: center;
+}
+
+/* 重點句 */
+.statement {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  align-items: center;
+  gap: 22px;
+  text-align: center;
+  font-size: 66px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.statement .note-line {
+  margin-top: 40px;
+  padding: 22px 44px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+/* 生命歷程 */
+.stages {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  gap: 26px;
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 48px;
+  align-items: baseline;
+  padding-bottom: 22px;
+  border-bottom: 1px dashed var(--line);
+}
+
+.stage .age {
+  font-size: 52px;
+  font-weight: 900;
+  color: var(--accent);
+}
+
+.stage p { font-size: 34px; line-height: 1.7; }
+
+/* 對聯 */
+.couplet {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  justify-content: center;
+  gap: 220px;
+}
+
+.couplet p {
+  writing-mode: vertical-rl;
+  padding: 50px 34px;
+  background: var(--card);
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 0 8px var(--paper), 0 0 0 10px var(--line);
+  font-size: 64px;
+  font-weight: 900;
+  letter-spacing: .18em;
+}
+
+/* 二十篇 */
+.pian {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-content: center;
+}
+
+.pian h3 {
+  margin-bottom: 24px;
+  font-family: var(--sans);
+  font-size: 30px;
+  letter-spacing: .3em;
+  color: var(--accent);
+}
+
+.pian ol {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 40px;
+  font-size: 46px;
+}
+
+.pian li span {
+  display: inline-block;
+  width: 70px;
+  font-family: var(--sans);
+  font-size: 26px;
+  color: var(--ink-soft);
+}
+
 /* 文字強調 */
 .hl { box-shadow: inset 0 -.35em 0 var(--accent-soft); }
 .red { color: var(--accent); }
