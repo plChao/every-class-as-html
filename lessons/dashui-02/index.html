@@ -39,7 +39,7 @@
       font-size: 56px;
       font-weight: 600;
       text-align: center;
-      line-height: 1.6;
+      line-height: 1.45;
     }
 
     /* 前言：根本之樹 */
@@ -86,8 +86,9 @@
       justify-content: center;
       gap: 70px;
     }
-    .xun .vertical { font-size: 32px; line-height: 1.9; letter-spacing: .05em; height: 100%; }
+    .xun .vertical { font-size: 32px; line-height: 1.6; letter-spacing: .05em; height: 100%; }
     .xun .vertical .title { font-weight: 900; color: var(--accent); }
+    .xun .vertical .nowrap { white-space: nowrap; }
     .xun img { align-self: center; width: 300px; }
     .xun-src {
       margin-top: 14px;
@@ -112,7 +113,7 @@
       border-radius: 14px;
       font-size: 46px;
       font-weight: 700;
-      line-height: 1.45;
+      line-height: 1.35;
       text-align: center;
     }
     .flow .node.key { background: var(--accent); border-color: var(--accent); color: var(--paper); }
@@ -140,7 +141,7 @@
     .gewu .side .res { padding: 8px 28px; border: 2px solid var(--accent); border-radius: 99px; font-size: 40px; font-weight: 700; }
     .gewu .mid { text-align: center; }
     .gewu .mid .top { font-size: 92px; font-weight: 900; color: var(--accent); letter-spacing: .2em; }
-    .gewu .mid .crit { margin-top: 26px; padding: 30px 34px; background: var(--card); border: 1px solid var(--line); font-size: 34px; line-height: 1.75; text-align: left; }
+    .gewu .mid .crit { margin-top: 26px; padding: 30px 34px; background: var(--card); border: 1px solid var(--line); font-size: 34px; line-height: 1.5; text-align: left; }
     .gewu .mid .zhi { margin-top: 34px; font-size: 60px; font-weight: 900; color: var(--accent); }
     .gewu .mid .zhi small { font-size: .6em; color: var(--ink); }
 
@@ -166,11 +167,11 @@
       text-align: center;
     }
     .fork .end { font-size: 80px; font-weight: 900; letter-spacing: .2em; }
-    .fork .end small { display: block; margin-top: 18px; font-size: 38px; font-weight: 400; letter-spacing: .05em; color: var(--ink-soft); line-height: 1.5; }
+    .fork .end small { display: block; margin-top: 18px; font-size: 38px; font-weight: 400; letter-spacing: .05em; color: var(--ink-soft); line-height: 1.4; }
     .fork .arr { font-size: 70px; color: var(--ink-soft); }
     .fork .core { padding: 40px; background: var(--card); border: 2px solid var(--accent); border-radius: 20px; }
     .fork .core .a { font-size: 40px; font-weight: 700; color: var(--accent); }
-    .fork .core .b { margin: 14px 0; font-size: 44px; line-height: 1.5; }
+    .fork .core .b { margin: 14px 0; font-size: 44px; line-height: 1.4; }
     .fork .core .c { display: inline-block; padding: 8px 30px; background: var(--accent); color: var(--paper); border-radius: 99px; font-size: 44px; font-weight: 900; }
     .fork .core .d { margin-top: 18px; font-size: 54px; font-weight: 900; color: var(--jade); }
 
@@ -218,7 +219,7 @@
       border-left: 8px solid var(--accent);
       font-family: var(--sans);
       font-size: 34px;
-      line-height: 1.7;
+      line-height: 1.5;
     }
     .ask::before { content: "想一想"; margin-right: 18px; padding: 2px 14px; background: var(--accent); color: var(--paper); border-radius: 6px; font-size: .8em; }
 
@@ -237,6 +238,52 @@
     }
     .slide.bless .t1 { top: 70px; font-size: 96px; color: #fff; }
     .slide.bless .t2 { bottom: 70px; font-size: 110px; color: #ffe94a; }
+    /* 五步功夫：定靜安慮得 */
+    .wubu { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+    .wubu .src { text-align: center; font-size: 36px; font-weight: 600; letter-spacing: .04em; }
+    .wubu .src b { color: var(--accent); font-weight: 900; }
+    .wubu .zhi { text-align: center; font-size: 30px; color: var(--ink-soft); }
+    .wubu .zhi b { color: var(--jade); }
+    .wubu .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 44px; }
+    .wubu .wstep { position: relative; background: var(--card); border: 1px solid var(--line); border-top: 6px solid var(--accent); padding: 18px 24px 20px; }
+    .wubu .wstep + .wstep::before { content: "→"; position: absolute; left: -38px; top: 30px; font-size: 34px; color: var(--ink-soft); }
+    .wubu .wstep .ch { font-size: 68px; font-weight: 900; line-height: 1; color: var(--accent); text-align: center; }
+    .wubu .wstep .yi { margin-top: 8px; text-align: center; font-size: 30px; font-weight: 900; color: var(--jade); }
+    .wubu .wstep .bh { margin-top: 8px; font-size: 26px; line-height: 1.45; color: var(--ink-soft); }
+    .wubu .wstep .xiu { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); font-size: 28px; line-height: 1.45; }
+    .wubu .wstep .xiu i { display: block; font-style: normal; font-family: var(--sans); font-size: 21px; letter-spacing: .2em; color: var(--accent); margin-bottom: 2px; }
+    .wubu .under { text-align: center; font-size: 32px; }
+    /* 本課行距調小（覆寫共用 deck.css） */
+    .slide { line-height: 1.5; }
+    .vertical { line-height: 1.7; }
+    .passage { line-height: 1.7; }
+    .card { line-height: 1.5; }
+    .notes, .question, .quiz-q, .statement { line-height: 1.45; }
+    .yuanwen { line-height: 1.6; }
+    .yuanwen.l { line-height: 1.55; }
+    .yuanwen.xl { line-height: 1.5; }
+    .baihua { line-height: 1.6; }
+    .lead { line-height: 1.6; }
+    .quote-block { line-height: 1.6; }
+    .quiz-match.fill .fill-text { line-height: 1.9; }
+    .stage p { line-height: 1.5; }
+    .toc .keys { line-height: 1.7; }
+    .flow .node small { white-space: nowrap; }
+    /* 合併頁：訓文（下）＋五教都歸於一 */
+    .xun .wujiao { align-self: center; display: flex; flex-direction: column; align-items: center; gap: 22px; width: 560px; }
+    .xun .wujiao img { width: 100%; max-height: 520px; object-fit: contain; padding: 10px; background: #fff; border: 1px solid var(--line); }
+    .xun .wujiao p { font-size: 34px; line-height: 1.5; text-align: center; }
+    /* 七情六慾．三心四相．十惡八邪 */
+    .xiang { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 34px; }
+    .xiang .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .xiang .card { padding: 28px 34px; font-size: 30px; line-height: 1.5; border-top: 6px solid var(--accent); }
+    .xiang .card h3 { font-family: inherit; font-size: 46px; font-weight: 900; letter-spacing: .08em; color: var(--accent); margin-bottom: 6px; text-align: center; }
+    .xiang .card .src { margin-bottom: 14px; font-family: var(--sans); font-size: 22px; color: var(--ink-soft); text-align: center; }
+    .xiang .card dl { display: flex; flex-direction: column; gap: 10px; }
+    .xiang .card dt { font-size: 36px; font-weight: 900; color: var(--jade); }
+    .xiang .card dd { margin: 2px 0 0; }
+    .xiang .card dd small { display: block; font-size: 25px; color: var(--ink-soft); }
+    .xiang .under { margin-top: 0; font-size: 38px; }
   </style>
 </head>
 <body>
@@ -245,13 +292,13 @@
 <!-- ================= 封面 ================= -->
 
 <section class="slide cover" data-title="封面">
-  <div class="seal"><span>大</span><span>學</span></div><p class="kicker">大學選讀．第二講</p><h1>大學（二）</h1><p class="subtitle">【第四章～第九章】</p><p class="meta" style="font-size:22px;letter-spacing:.05em">本簡報純為公益分享，引用之圖片或影片之版權屬原圖創作者，請勿任意轉傳。若涉及侵權請告知。</p>
+  <div class="seal"><span>大</span><span>學</span></div><p class="kicker">大學選讀．第二講</p><h1>大學（二）</h1><p class="subtitle">【第四章～第九章】</p>
 </section>
 
 <!-- ================= 複習：三綱領八條目 ================= -->
 
 <section class="slide" data-title="複習 三綱領填空">
-  <header class="slide-head"><span class="kicker">上週複習</span><h2>三綱領</h2><span class="tag">填空 3 格</span></header><div class="quiz-match fill no-advance"><p class="quiz-hint">點下方的詞依序填入空格（先點空格可以指定位置），填好按「對答案」；填錯的空格點一下可以重填。</p><p class="fill-text">大學之道，<br>在<button class="match-left" data-answer="a"><span class="slot">？</span><span class="fix"></span></button>，在<button class="match-left" data-answer="b"><span class="slot">？</span><span class="fix"></span></button>，在<button class="match-left" data-answer="c"><span class="slot">？</span><span class="fix"></span></button>。</p><div class="match-pool"><button class="match-chip" data-key="x1">修身</button><button class="match-chip" data-key="c">止於至善</button><button class="match-chip" data-key="a">明明德</button><button class="match-chip" data-key="x2">致知</button><button class="match-chip" data-key="b">親民</button></div><div class="quiz-bar"><button class="quiz-check primary">對答案</button><button class="quiz-reset">重來</button><span class="verdict"></span></div></div>
+  <header class="slide-head"><span class="kicker">上週複習</span><h2>三綱領</h2><span class="tag">填空 3 格</span></header><div class="quiz-match fill no-advance"><p class="quiz-hint">點下方的詞依序填入空格（先點空格可以指定位置），填好按「對答案」；填錯的空格點一下可以重填。</p><p class="fill-text">大學之道，<br>在<button class="match-left" data-answer="a"><span class="slot">？</span><span class="fix"></span></button>，在<button class="match-left" data-answer="b"><span class="slot">？</span><span class="fix"></span></button>，在<button class="match-left" data-answer="c"><span class="slot">？</span><span class="fix"></span></button>。</p><div class="match-pool"><button class="match-chip" data-key="x1">修身</button><button class="match-chip" data-key="c">止於至善</button><button class="match-chip" data-key="a">明明德</button><button class="match-chip" data-key="x2">致知</button><button class="match-chip" data-key="b">新民</button></div><div class="quiz-bar"><button class="quiz-check primary">對答案</button><button class="quiz-reset">重來</button><span class="verdict"></span></div></div>
 </section>
 
 <section class="slide" data-title="複習 八條目排序">
@@ -259,18 +306,10 @@
 </section>
 
 <section class="slide" data-title="複習 今天讀到哪裡">
-  <header class="slide-head"><span class="kicker">上週複習</span><h2>今天讀第四章～第九章</h2></header><div class="flows"><div class="flow"><div class="node soft">第四章<small>述本末</small></div><span class="arr">→</span><div class="node key">第五章<small>格物致知</small></div><span class="arr">→</span><div class="node key">第六章<small>誠意</small></div><span class="arr">→</span><div class="node key">第七章<small>正心修身</small></div><span class="arr">→</span><div class="node key">第八章<small>修身齊家</small></div><span class="arr">→</span><div class="node key">第九章<small>齊家治國</small></div></div><p class="under">傳文第五章到第九章，依序解釋八條目，<span class="red">一步一步由內而外</span>。</p></div>
+  <header class="slide-head"><span class="kicker">上週複習</span><h2>今天讀第四章～第九章</h2></header><div class="flows"><div class="flow"><div class="node soft">四<small>述本末</small></div><span class="arr">→</span><div class="node key">五<small>格物致知</small></div><span class="arr">→</span><div class="node key">六<small>誠意</small></div><span class="arr">→</span><div class="node key">七<small>正心修身</small></div><span class="arr">→</span><div class="node key">八<small>修身齊家</small></div><span class="arr">→</span><div class="node key">九<small>齊家治國</small></div></div><p class="under">傳文第五章到第九章，依序解釋八條目，<span class="red">一步一步由內而外</span>。</p></div>
 </section>
 
 <!-- ================= 前言 ================= -->
-
-<section class="slide section" data-title="前言">
-  <div class="num">前言</div><h2>只有我做得到</h2><p><a class="video-link" style="font-size:30px" href="https://www.youtube.com/results?search_query=%E6%A5%8A%E5%9F%B9%E5%AE%89+%E5%8F%AA%E6%9C%89%E6%88%91%E5%81%9A%E5%BE%97%E5%88%B0" target="_blank" rel="noopener">▶ 影片：楊培安〈只有我做得到〉</a></p>
-</section>
-
-<section class="slide" data-title="這堂課不是激勵課程">
-  <header class="slide-head"><span class="kicker">前言</span><h2>這堂課……</h2></header><div class="collage"><img src="img/yes.jpg" alt="手拿 YES 牌子"><img src="img/yes-you-can.jpg" alt="YES YOU CAN"><img src="img/jiayou.jpg" alt="加油！全力以赴"><img src="img/no.png" alt="雙手打叉"></div><p class="banner step">這堂課沒有激勵或互動課程般，<br>讓各位血脈賁張、熱情澎湃！</p>
-</section>
 
 <section class="slide" data-title="平實中啟發智慧">
   <header class="slide-head"><span class="kicker">前言</span><h2>平實中的智慧</h2></header><div class="figwrap left"><img src="img/dao.jpg" alt="書法「道」字"><div class="lead"><p>這堂經典課它很平實，</p><p>但它卻能在平實中啟發我們無窮的智慧，</p><p>而要解決人生中所有的問題，</p><p>唯有汲取「<span class="red">經典</span>」的智慧，</p><p>唯有「<span class="red">道</span>」。</p></div></div>
@@ -296,40 +335,24 @@
   <header class="slide-head"><span class="kicker">前言</span><h2>沒有正確的知見</h2></header><div class="figwrap left"><img src="img/xianfo-cixun.png" alt="仙佛慈訓" style="height:600px"><div class="quote-block"><p>沒有正確的知見，很容易<br>使道心退轉！道念偏差！<br>也會淪入迷信般的修行，<br>使法輪空轉，法華無光。</p><p class="by">仙佛慈訓</p></div></div>
 </section>
 
-<section class="slide" data-title="各教聖人為什麼要留下經典">
-  <header class="slide-head"><span class="kicker">前言</span><h2>各教聖人為什麼要留下經典</h2></header><div class="figwrap" style="grid-template-columns:1fr"><img class="frame" src="img/sages.png" alt="各教聖人像" style="justify-self:center;max-width:1400px;max-height:560px"></div>
-</section>
-
-<section class="slide" data-title="不二法門">
-  <header class="slide-head"><span class="kicker">前言</span><h2>不二法門</h2></header><div class="lead s"><p>佛法通說有八萬四千法門，以便使不同根機的眾生，能夠以適合自己的法門而去除煩惱。</p><p>從這八萬四千法門，不論哪一門進入，全部都是要匯歸回到「不二法門」來。</p><p class="red">「不二法門」是指超越了一切是非、善惡等差別的相對境界，</p><p>能得不可思議、無所分別的真理。</p></div><p class="src-line">https://www.enlighten.org.tw/dharma/11/84</p>
-</section>
-
-<section class="slide" data-title="亙古不變的不二法門">
-  <header class="slide-head"><span class="kicker">前言</span><h2>亙古不變</h2></header><div class="figwrap" style="grid-template-columns:1fr;justify-items:center;gap:40px"><img src="img/three-teachings.jpg" alt="儒釋道：道家做人、儒家做事、佛家修心" style="max-width:1300px;max-height:440px"><p style="font-size:48px;text-align:center">各教聖人之所以要留下經典，就是<br>因為有亙古不變的<span class="red" style="font-weight:900">不二法門</span>存在。</p></div>
-</section>
-
-<section class="slide" data-title="修行就是得一">
-  <header class="slide-head"><span class="kicker">前言</span><h2>修行就是得「一」</h2></header><div class="figwrap" style="grid-template-columns:1fr;justify-items:center;gap:44px"><img src="img/hands.jpg" alt="合十的雙手" style="max-width:1100px;max-height:380px;width:100%;object-fit:cover"><p style="font-size:46px;text-align:center;line-height:1.8">修行就是不斷地把滲入性中的雜質提煉出去，<br>煉到只剩一個先天本我的成份，<br>煉到「純一不雜」，煉到<span class="red" style="font-weight:900">真正的得「一」。</span></p></div>
-</section>
-
 <section class="slide section" data-title="大學真義">
   <div class="num">大學</div><h2>真　義</h2>
 </section>
 
 <section class="slide" data-title="大學之道之真義（上）">
-  <header class="slide-head"><span class="kicker">前言．訓文</span><h2>大學之道之真義（上）</h2><span class="tag">光慧　崇德佛院 2016.06.25</span></header><div class="xun"><div class="vertical"><p class="title">大學之道之真義</p><p>大學乃四書之首</p><p>為人立身處世之苞桑</p><p>奠定內聖外王功夫之要領</p><p>故萬物之靈　由少至壯　由壯至老</p><p>　二六時中當遵行</p><p>大學之道</p><p>其為成聖成賢之方向</p><p>　　及第聖域賢關之要道</p><p>　　返樸歸真之方向</p><p>其<span class="red">三綱領　八條目</span></p><p>鑽研深入　明道致用　使身心靈日新又新</p><p>其五步功夫　<span class="red">定靜安慮得</span></p><p>由卑而高　由淺至深　貫徹貫悟</p><p>若真知物之本末　不紊事之終始</p><p>行住坐臥則近道矣</p></div><img src="img/jigong.jpg" alt="濟公活佛"></div>
+  <header class="slide-head"><span class="kicker">前言．訓文</span><h2>大學之道之真義（上）</h2><span class="tag">光慧　崇德佛院 2016.06.25</span></header><div class="xun"><div class="vertical"><p class="title">大學之道之真義</p><p>大學乃四書之首</p><p>為人立身處世之苞桑</p><p>奠定內聖外王功夫之要領</p><p>故萬物之靈　由少至壯　由壯至老</p><p>　二六時中當遵行</p><p>大學之道</p><p>其為成聖成賢之方向</p><p>　　及第聖域賢關之要道</p><p>　　返樸歸真之方向</p><p>其<span class="red">三綱領　八條目</span></p><p class="nowrap">鑽研深入　明道致用　使身心靈日新又新</p><p>其五步功夫　<span class="red">定靜安慮得</span></p><p>由卑而高　由淺至深　貫徹貫悟</p><p>若真知物之本末　不紊事之終始</p><p>行住坐臥則近道矣</p></div><img src="img/jigong.jpg" alt="濟公活佛"></div>
 </section>
 
-<section class="slide" data-title="大學之道之真義（下）">
-  <header class="slide-head"><span class="kicker">前言．訓文</span><h2>大學之道之真義（下）</h2><span class="tag">光慧　台中大甲區正承佛院 2016.06.25</span></header><div class="xun"><div class="vertical"><p>所謂大學之道</p><p><span class="red">孟子</span>曰　耳目之官不思也　而蔽於物</p><p>心之官則思　思則得之</p><p>天所與我也　先立乎其大</p><p>　則其小者不可奪也</p><p>故從其大體為大人</p><p><span class="red">老子</span>云　天下之母　吾不知其名</p><p>　字之曰道</p><p>強為之名曰大　大曰逝　逝曰遠　遠曰返</p><p>故道大　天大　地大　王亦大</p><p>人法地　地法天　天法道　道法自然</p><p>人得<span class="red">一</span>為大</p><p><span class="red">孔子</span>言　執中貫一</p><p><span class="red">釋迦</span>曰　萬法歸一</p><p><span class="red">老子</span>云　抱元守一</p><p><span class="red">耶穌</span>闡　默禱親一</p><p><span class="red">穆罕默德</span>闡揚　清真返一</p><p>芸芸眾生得道後　莫不學習疇昔之者</p><p>從學修講辦行之中　言行合一　心志專一</p><p>得一善　則拳拳服膺　而弗失之矣</p><p>望眾修士　終食之間不離道</p><p>深之悟之　體之達之　方能入大學之道矣</p></div></div>
+<section class="slide" data-title="五步功夫 定靜安慮得">
+  <header class="slide-head"><span class="kicker">前言．補充</span><h2>五步功夫：定靜安慮得</h2><span class="tag">《大學》經一章</span></header><div class="wubu"><p class="src">知止而后有<b>定</b>，定而后能<b>靜</b>，靜而后能<b>安</b>，安而后能<b>慮</b>，慮而后能<b>得</b>。</p><p class="zhi">起點是<b>「知止」</b>：知道修行的目標，就是明心見性、返本還原，止於至善。</p><div class="steps"><div class="wstep"><div class="ch">定</div><div class="yi">志有定向</div><p class="bh">知道目標，心有方向，不東搖西擺。</p><p class="xiu"><i>修行上</i>立定成佛之志，道心堅固不退轉。</p></div><div class="wstep"><div class="ch">靜</div><div class="yi">心不妄動</div><p class="bh">不被誘惑、雜念拉著跑。</p><p class="xiu"><i>修行上</i>收攝六根，妄念不起，妄心止息。</p></div><div class="wstep"><div class="ch">安</div><div class="yi">所處而安</div><p class="bh">順境逆境，都能安穩自在。</p><p class="xiu"><i>修行上</i>順逆境界現前，皆能安然受之。</p></div><div class="wstep"><div class="ch">慮</div><div class="yi">處事精詳</div><p class="bh">思慮清明，想得周到。</p><p class="xiu"><i>修行上</i>心清智慧生，觀照自心、明辨是非。</p></div><div class="wstep"><div class="ch">得</div><div class="yi">得其所止</div><p class="bh">做得恰當，達到至善。</p><p class="xiu"><i>修行上</i>明心見性，返本還原，得「一」。</p></div></div><p class="under">修行是<span class="red">一步一步向內煉心</span>：心定、心靜、心安，智慧才生，最後<span class="red">得一</span>。</p></div>
 </section>
 
-<section class="slide" data-title="五教都歸於一">
-  <header class="slide-head"><span class="kicker">前言</span><h2>五教都歸於「一」</h2></header><div class="figwrap"><div class="lead"><p>佛家：萬法歸一、</p><p>道家：抱元守一、</p><p>儒家：執中精一、</p><p>耶教：默禱親一、</p><p>回教：清真返一。</p><p>可見五教經典，都離不開<span class="jade" style="font-weight:900">心性</span>，最後達到<span class="red" style="font-weight:900">「一」</span>。</p></div><img class="frame" src="img/wujiao.jpg" alt="五教聖人圖" style="max-height:660px"></div>
+<section class="slide" data-title="大學之道之真義（下） 五教都歸於一">
+  <header class="slide-head"><span class="kicker">前言．訓文</span><h2>大學之道之真義（下）</h2><span class="tag">光慧　台中大甲區正承佛院 2016.06.25</span></header><div class="xun"><div class="vertical"><p>人得<span class="red">一</span>為大</p><p><span class="red">孔子</span>言　執中貫一</p><p><span class="red">釋迦</span>曰　萬法歸一</p><p><span class="red">老子</span>云　抱元守一</p><p><span class="red">耶穌</span>闡　默禱親一</p><p><span class="red">穆罕默德</span>闡揚　清真返一</p><p>芸芸眾生得道後　莫不學習疇昔之者</p><p>從學修講辦行之中　言行合一　心志專一</p><p>得一善　則拳拳服膺　而弗失之矣</p><p>望眾修士　終食之間不離道</p><p>深之悟之　體之達之　方能入大學之道矣</p></div><div class="wujiao"><img src="img/wujiao.jpg" alt="五教聖人圖"><p>五教經典都離不開<span class="jade" style="font-weight:900">心性</span>，<br>最後都歸於<span class="red" style="font-weight:900">「一」</span>。</p></div></div>
 </section>
 
 <section class="slide" data-title="真正的大學">
-  <header class="slide-head"><span class="kicker">前言</span><h2>真正的「大學」</h2></header><div class="lead"><p>學問要做得大，做得根本，</p><p>就要在萬物皆同的本源～<span class="red" style="font-weight:900">〝一〞</span></p><p>上去下功夫才是真正的「大學」！</p><p class="jade step" style="margin-top:30px;font-weight:700">學問要從哪裡開始呢？</p><p class="em step">就是從自己的身上開始</p></div>
+  <header class="slide-head"><span class="kicker">前言</span><h2>真正的「大學」</h2></header><div class="lead"><p>學問要做得大，做得根本，</p><p>就要在萬物皆同的本源～<span class="red" style="font-weight:900">〝一〞</span></p><p>上去下功夫才是真正的「大學」！</p><p class="jade" style="margin-top:30px;font-weight:700">學問要從哪裡開始呢？</p><p class="em">就是從自己的身上開始</p></div>
 </section>
 
 <section class="slide" data-title="遇見自己">
@@ -349,11 +372,11 @@
 </section>
 
 <section class="slide" data-title="第四章 經文">
-  <header class="slide-head"><span class="kicker">第四章．述本末</span><h2>經文</h2></header><div class="chapter"><p class="yuanwen">子曰：「聽訟，吾猶人也。必也，使無訟乎！」<br>無情者，不得盡其辭。大畏民志，此謂知本。此謂知之至也。</p></div>
+  <header class="slide-head"><span class="kicker">第四章．述本末</span><h2>經文</h2></header><div class="chapter"><p class="yuanwen">子曰：「聽訟，吾猶人也。必也，使無訟乎！」<br>無情者，不得盡其辭。大畏民志，此謂知本。此謂知之至也。</p><p class="baihua" data-label="白話">孔子說：「審理官司，我和別人差不多；一定要做到的，是讓官司根本不發生！」讓沒有實情、說假話的人，不敢花言巧語、狡辯到底；讓人民內心有所敬畏、不敢欺瞞，這就叫做懂得根本。這就是「知之至」：<span class="red" style="font-weight:900">會在乎自己的良心，時時有所自省。</span></p></div>
 </section>
 
 <section class="slide" data-title="聽訟之喻">
-  <header class="slide-head"><span class="kicker">第四章．述本末</span><h2>聽訟之喻</h2><span class="tag">無非論格物致知之義</span></header><div class="lead"><p>陷溺<span class="red">物欲</span>牽引，就會產生「訟」，</p><p>所謂「訟」，就是爭辨善惡、是非、好壞，</p><p>我們如果認為物有好壞，</p><p>自然會對所謂的好物產生貪求之心，</p><p>所以孔子說「必也，使無訟乎」就是要</p><p>把這個<span class="red" style="font-weight:900">分別執著好壞之心去除之。</span></p></div>
+  <header class="slide-head"><span class="kicker">第四章．述本末</span><h2>聽訟之喻</h2><span class="tag">無非論格物致知之義</span></header><div class="lead"><p>所謂「訟」，就是爭辨善惡、是非、好壞；</p><p>心被<span class="red">物欲</span>牽引，就會分出好壞，對「好」生起貪求。</p><p>修行，是要時時<span class="red" style="font-weight:900">觀照到自己有好惡的執著</span>，</p><p>看見了，就輕輕放下分別，</p><p><span class="jade" style="font-weight:900">學習隨喜當下</span>，歡喜接受眼前的每一個因緣。</p><p>孔子說「必也，使無訟乎」，就是讓心回到不爭的清明。</p></div>
 </section>
 
 <section class="slide" data-title="第四章 本章結論">
@@ -387,15 +410,19 @@
 </section>
 
 <section class="slide" data-title="格物致知：凡夫與聖人">
-  <header class="slide-head"><span class="kicker">第五章．述格物致知</span><h2>格物致知</h2></header><div class="fork"><div class="end">凡夫<small>放情縱欲<br>為物所役</small></div><span class="arr">←</span><div class="core"><div class="a">修道</div><div class="b">改毛病<br>去脾氣</div><div class="c">格物</div><div class="d">超凡入聖</div></div><span class="arr">→</span><div class="end">聖人<small>盡物之性<br>明乎物而盡其情</small></div></div>
+  <header class="slide-head"><span class="kicker">第五章．述格物致知</span><h2>格物致知</h2></header><div class="flows"><div class="fork" style="flex:none"><div class="end">凡夫<small>放情縱欲<br>為物所役</small></div><span class="arr">←</span><div class="core"><div class="a">修道</div><div class="b">改毛病<br>去脾氣</div><div class="c">格物</div><div class="d">超凡入聖</div></div><span class="arr">→</span><div class="end">聖人<small>盡物之性<br>明乎物而盡其情</small></div></div><p class="under" style="margin-top:0;font-size:38px;line-height:1.5"><span class="red" style="font-weight:900">明乎物而盡其情</span>：明白外物和自己的情欲是怎麼回事，<br>所以能恰當地對待它們，不會被它們蒙蔽或牽著走。</p></div>
 </section>
 
 <section class="slide" data-title="濟公活佛慈語：執著罣礙">
   <header class="slide-head"><span class="kicker">第五章．述格物致知</span><h2>濟公活佛慈語</h2></header><div class="figwrap left"><img src="img/jigong-standing.jpg" alt="濟公活佛" style="max-height:640px"><div class="quote-block"><p>貪、嗔、癡、七情六慾、三心四相、十惡八邪。<br>這一切總歸起來就是<span class="jade">「執著、罣礙」</span>，<br>就是執著了<span class="red">形相。</span></p><p class="by">濟公活佛慈語</p><p class="jade" style="margin-top:36px;font-size:44px">「格物」就是要把內心的貪嗔痴、執著革除掉。<br>這是修道最基本、最重要的功夫。</p></div></div>
 </section>
 
+<section class="slide" data-title="七情六慾 三心四相 十惡八邪">
+  <header class="slide-head"><span class="kicker">第五章．述格物致知</span><h2>執著、罣礙有哪些？</h2><span class="tag">名詞解釋</span></header><div class="xiang"><div class="grid"><div class="card"><h3>七情六慾</h3><p class="src">心被外境牽動</p><dl><div><dt>七情</dt><dd>喜、怒、哀、懼、愛、惡、欲<small>心遇到外境，生起的七種情緒（《禮記．禮運》）</small></dd></div><div><dt>六慾</dt><dd>眼、耳、鼻、舌、身、意<small>六根貪著色、聲、香、味、觸、法而生的慾望</small></dd></div></dl></div><div class="card"><h3>三心四相</h3><p class="src">出自《金剛經》</p><dl><div><dt>三心</dt><dd>過去心、現在心、未來心<small>念念攀緣，抓著過去、現在、未來不放；經云「三心不可得」</small></dd></div><div><dt>四相</dt><dd>我相、人相、眾生相、壽者相<small>執著有「我」、有「他」，分出高低長短</small></dd></div></dl></div><div class="card"><h3>十惡八邪</h3><p class="src">身口意造作的偏差</p><dl><div><dt>十惡</dt><dd>身三：殺生、偷盜、邪淫<br>口四：妄語、兩舌、惡口、綺語<br>意三：貪、嗔、癡</dd></div><div><dt>八邪</dt><dd>八正道的反面<small>邪見、邪思惟、邪語、邪業、邪命、邪精進、邪念、邪定</small></dd></div></dl></div></div><p class="under">名目雖多，根源都是心<span class="red" style="font-weight:900">執著了形相</span>；「格物」就是一一觀照、一一革除。</p></div>
+</section>
+
 <section class="slide" data-title="隨止隨觀，隨觀隨止">
-  <header class="slide-head"><span class="kicker">第五章．述格物致知</span><h2>隨止隨觀，隨觀隨止</h2><span class="tag">《大學證釋》頁 62</span></header><div class="cols"><div class="card"><span class="big-word">格物</span><p>只是明白心身一切行止、動靜、視聽、情狀，格之，使無妄作、妄念而<span class="red">止</span>定其中。</p></div><div class="card"><span class="big-word">致知</span><p>只是就心、身、耳目一切行止、動靜，時時<span class="red">觀</span>察，皆能洞明無遺，而愈見聰明智慧。</p></div></div>
+  <header class="slide-head"><span class="kicker">第五章．述格物致知</span><h2>隨止隨觀，隨觀隨止</h2><span class="tag">《大學證釋》頁 62</span></header><div class="cols"><div class="card"><span class="big-word">格物</span><p>只是明白心身一切行止、動靜、視聽、情狀，格之，使無妄作、妄念而<span class="red">止</span>定其中。</p></div><div class="card"><span class="big-word">致知</span><p>只是就心、身、耳目一切行止、動靜，時時<span class="red">觀</span>察，皆能洞明無遺，而愈見聰明智慧。</p></div></div><p class="baihua" data-label="注"><b class="red">格物致知，相輔相成。</b>格物是「止」：格除妄念，讓心止定；致知是「觀」：時時覺察，看得透澈。觀得清，才看得見妄念、格得掉；格掉了，心更清明，觀照更深。好比擦鏡子：擦得越乾淨，照得越清楚；照得越清楚，越看得見哪裡還有灰塵。所以說「隨止隨觀，隨觀隨止」，<b class="jade">止中有觀，觀中有止。</b></p>
 </section>
 
 <section class="slide" data-title="物格而后知至">
@@ -429,11 +456,11 @@
 </section>
 
 <section class="slide" data-title="誠其意：毋自欺">
-  <header class="slide-head"><span class="kicker">第六章．述誠意</span><h2>誠其意：毋自欺</h2></header><div class="chengyi"><div class="card"><div class="big">誠其意</div><p style="margin:18px 0 8px;font-size:44px;font-weight:900" class="jade">毋自欺</p><p>不生妄念<br>不作妄想</p></div><div class="ladder"><span class="start">獨處．欲念</span><i>▼</i><span>自欺其心</span><i>▼</i><span>自昧其知</span><i>▼</i><span>自損其真</span><i>▼</i><span>自毀其性</span></div><div class="card"><p style="font-size:48px;font-weight:900;line-height:1.6" class="red">心不真<br>起妄想<br>即是自欺</p></div></div>
+  <header class="slide-head"><span class="kicker">第六章．述誠意</span><h2>誠其意：毋自欺</h2></header><div class="flows" style="gap:30px"><div class="chengyi"><div class="card"><div class="big">誠其意</div><p style="margin:18px 0 8px;font-size:44px;font-weight:900" class="jade">毋自欺</p><p>不生妄念<br>不作妄想</p></div><div class="ladder"><span class="start">獨處．欲念</span><i>▼</i><span>自欺其心</span><i>▼</i><span>自昧其知</span><i>▼</i><span>自損其真</span><i>▼</i><span>自毀其性</span></div><div class="card"><p style="font-size:48px;font-weight:900;line-height:1.4" class="red">心不真<br>起妄想<br>即是自欺</p></div></div><p class="baihua" data-label="注"><b class="red">心不真</b>：心裡摻了私欲，不是從本性發出的真實；<b class="red">起妄想</b>：另外生出不實的念頭，如「一下下沒關係」「別人也這樣」；<b class="red">即是自欺</b>：良心明明知道對錯，卻用這些念頭說服自己不要聽它。被騙的，是自己的良知。</p></div>
 </section>
 
 <section class="slide" data-title="君子必慎其獨">
-  <header class="slide-head"><span class="kicker">第六章．述誠意</span><h2>君子必慎其獨</h2></header><div class="figwrap"><div class="lead s" style="gap:16px"><p>戒懼、慎獨都必須在</p><p>「獨知」之時念念警覺，</p><p>所以，人應對自身的修持</p><p>進行高度的道德自律工夫，</p><p>期以致於<span class="red" style="font-weight:900">「誠」</span>。</p><p class="ask step">一旦有了隱形戒指，是否還是會做合乎道德準則的事，還是去做滿足私慾的事？</p></div><img src="img/leaves-dark.jpg" alt="綠葉" style="max-width:520px"></div>
+  <header class="slide-head"><span class="kicker">第六章．述誠意</span><h2>君子必慎其獨</h2></header><div class="figwrap"><div class="lead s" style="gap:16px"><p>戒懼、慎獨都必須在</p><p>「獨知」之時念念警覺，</p><p>所以，人應對自身的修持</p><p>進行高度的道德自律工夫，</p><p>期以致於<span class="red" style="font-weight:900">「誠」</span>。</p><p class="ask">一旦有了隱形戒指，是否還是會做合乎道德準則的事，還是去做滿足私慾的事？</p></div><img src="img/leaves-dark.jpg" alt="綠葉" style="max-width:520px"></div>
 </section>
 
 <section class="slide" data-title="白水聖帝慈訓 慎獨篇">
@@ -467,11 +494,11 @@
 </section>
 
 <section class="slide" data-title="何謂正">
-  <header class="slide-head"><span class="kicker">第七章．述正心修身</span><h2>何謂「正」</h2></header><div class="flows"><div class="flow"><div class="node key" style="font-size:72px">身</div><span class="arr">→</span><div class="node" style="line-height:1.7">忿懥<br>恐懼<br>好樂<br>憂患</div><span class="arr">→</span><div class="node soft" style="font-size:50px">皆是<span class="red" style="font-weight:900">心</span><br>不得其正</div><span class="arr" style="margin-left:40px">｜</span><img src="img/jigong.jpg" alt="濟公活佛" style="height:300px;margin-left:40px"><div class="node soft" style="font-size:50px">徒兒懂得<br><span class="red" style="font-weight:900">止於一</span><br>就是<span class="jade" style="font-weight:900">正</span></div></div></div>
+  <header class="slide-head"><span class="kicker">第七章．述正心修身</span><h2>何謂「正」</h2></header><div class="flows"><div class="flow"><div class="node key" style="font-size:72px">身</div><span class="arr">→</span><div class="node" style="line-height:1.45">忿懥<br>恐懼<br>好樂<br>憂患</div><span class="arr">→</span><div class="node soft" style="font-size:50px">皆是<span class="red" style="font-weight:900">心</span><br>不得其正</div><span class="arr" style="margin-left:40px">｜</span><img src="img/jigong.jpg" alt="濟公活佛" style="height:300px;margin-left:40px"><div class="node soft" style="font-size:50px">徒兒懂得<br><span class="red" style="font-weight:900">止於一</span><br>就是<span class="jade" style="font-weight:900">正</span></div></div></div>
 </section>
 
 <section class="slide" data-title="正心修身">
-  <header class="slide-head"><span class="kicker">第七章．述正心修身</span><h2>正心修身</h2></header><div class="figwrap"><div class="lead"><p>七情，皆生於<span class="red" style="font-weight:900">心</span>，</p><p>心能正，則思無邪而身正矣，</p><p>故正心為修身之本。</p><p>心若不在（存），則視而不見、</p><p>聽而不聞、食而不知其味。</p></div><div style="display:flex;flex-direction:column;align-items:center;gap:20px"><img src="img/pingchang.png" alt="蹺蹺板上的人與愛心" style="width:560px"><p class="red" style="font-size:52px;font-weight:900">平常心</p><a class="video-link" style="align-self:center" href="https://www.youtube.com/results?search_query=%E5%B9%B3%E5%B8%B8%E5%BF%83+%E5%A6%82%E4%BD%95%E4%BF%AE%E9%81%93" target="_blank" rel="noopener">▶ 影片：平常心（如何修道）</a></div></div>
+  <header class="slide-head"><span class="kicker">第七章．述正心修身</span><h2>正心修身</h2></header><div class="figwrap"><div class="lead"><p>七情，皆生於<span class="red" style="font-weight:900">心</span>，</p><p>心能正，則思無邪而身正矣，</p><p>故正心為修身之本。</p><p>心若不在（存），則視而不見、</p><p>聽而不聞、食而不知其味。</p><p class="em">事來則應，事去則靜，就是平常心。</p></div><div style="display:flex;flex-direction:column;align-items:center;gap:20px"><img src="img/pingchang.png" alt="蹺蹺板上的人與愛心" style="width:520px"><p class="red" style="font-size:52px;font-weight:900">平常心</p><a class="video-link" style="align-self:center" href="https://www.youtube.com/watch?v=tPNCw9fsjME" target="_blank" rel="noopener">▶ 影片：聽星雲大師說「平常心」</a></div></div>
 </section>
 
 <section class="slide" data-title="呂祖求心篇">
@@ -479,7 +506,7 @@
 </section>
 
 <section class="slide" data-title="第七章 本章結論">
-  <header class="slide-head"><span class="kicker">第七章．述正心修身</span><h2>本章結論</h2><span class="tag">儒教自始至終，不外乎得力於</span></header><div class="figwrap"><div><div class="rows4"><div class="r"><b>格</b><span>格物，</span>內外一切都是物（包含人身）</div><div class="r"><b>致</b><span>致知，</span>顯現自性的妙智慧</div><div class="r"><b>誠</b><span>誠意，</span>省察其念以去妄存真</div><div class="r"><b>正</b><span>正心，</span>存心養性以止於「一」</div></div><p class="under" style="text-align:left">四者又以<span class="red" style="font-weight:900">誠正</span>為成功之基，而括之以一。</p></div><img src="img/cheng.png" alt="書法「誠」字" style="max-width:360px"></div>
+  <header class="slide-head"><span class="kicker">第七章．述正心修身</span><h2>本章結論</h2><span class="tag">儒教自始至終，不外乎得力於</span></header><div class="figwrap"><div><div class="rows4"><div class="r"><b>格</b><span>格物，</span>覺察私慾</div><div class="r"><b>致</b><span>致知，</span>顯現自性的妙智慧</div><div class="r"><b>誠</b><span>誠意，</span>省察其念以去妄存真</div><div class="r"><b>正</b><span>正心，</span>存心養性以止於「一」</div></div><p class="under" style="text-align:left">四者又以<span class="red" style="font-weight:900">誠正</span>為成功之基，而括之以一。</p></div><img src="img/cheng.png" alt="書法「誠」字" style="max-width:360px"></div>
 </section>
 
 <section class="slide" data-title="第七章 隨堂練習一">
@@ -487,7 +514,7 @@
 </section>
 
 <section class="slide" data-title="第七章 隨堂練習二 格致誠正">
-  <header class="slide-head"><span class="kicker">第七章．隨堂練習</span><h2>配對題：格、致、誠、正</h2><span class="tag">配對 4 題</span></header><div class="quiz-match no-advance"><p class="quiz-hint">先點題目，再點下方的答案；全部配好後按「對答案」，配錯的可以點一下重配。</p><div class="match-body"><div class="match-lefts" style="grid-template-columns:1fr"><button class="match-left" data-answer="a"><span class="who">格物</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="b"><span class="who">致知</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="c"><span class="who">誠意</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="d"><span class="who">正心</span><span class="slot">？</span><span class="fix"></span></button></div><div class="match-pool"><button class="match-chip" data-key="c">省察其念以去妄存真</button><button class="match-chip" data-key="d">存心養性以止於「一」</button><button class="match-chip" data-key="a">內外一切都是物（包含人身）</button><button class="match-chip" data-key="b">顯現自性的妙智慧</button></div></div><div class="quiz-bar"><button class="quiz-check primary">對答案</button><button class="quiz-reset">重來</button><span class="verdict"></span></div></div>
+  <header class="slide-head"><span class="kicker">第七章．隨堂練習</span><h2>配對題：格、致、誠、正</h2><span class="tag">配對 4 題</span></header><div class="quiz-match no-advance"><p class="quiz-hint">先點題目，再點下方的答案；全部配好後按「對答案」，配錯的可以點一下重配。</p><div class="match-body"><div class="match-lefts" style="grid-template-columns:1fr"><button class="match-left" data-answer="a"><span class="who">格物</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="b"><span class="who">致知</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="c"><span class="who">誠意</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="d"><span class="who">正心</span><span class="slot">？</span><span class="fix"></span></button></div><div class="match-pool"><button class="match-chip" data-key="c">省察其念以去妄存真</button><button class="match-chip" data-key="d">存心養性以止於「一」</button><button class="match-chip" data-key="a">覺察私慾</button><button class="match-chip" data-key="b">顯現自性的妙智慧</button></div></div><div class="quiz-bar"><button class="quiz-check primary">對答案</button><button class="quiz-reset">重來</button><span class="verdict"></span></div></div>
 </section>
 
 <!-- ---------- 第八章 ---------- -->
@@ -497,11 +524,11 @@
 </section>
 
 <section class="slide" data-title="第八章 經文">
-  <header class="slide-head"><span class="kicker">第八章．述修身齊家</span><h2>經文</h2></header><div class="chapter"><p class="yuanwen l">所謂齊其家在脩其身者：<br>人之其所親愛而辟焉，之其所賤惡而辟焉，<br>　之其所畏敬而辟焉，之其所哀矜而辟焉，<br>　之其所敖惰而辟焉。<br>故好而知其惡，惡而知其美者，天下鮮矣！<br>故諺有之曰：「人莫知其子之惡，莫知其苗之碩。」<br>此謂身不脩不可以齊其家。</p></div>
+  <header class="slide-head"><span class="kicker">第八章．述修身齊家</span><h2>經文</h2></header><div class="chapter"><p class="yuanwen l">所謂齊其家在脩其身者：<br>人之其所親愛而辟焉，之其所賤惡而辟焉，<br>　之其所畏敬而辟焉，之其所哀矜而辟焉，<br>　之其所敖惰而辟焉。<br>故好而知其惡，惡而知其美者，天下鮮矣！<br>故諺有之曰：「人莫知其子之惡，莫知其苗之碩。」<br>此謂身不脩不可以齊其家。</p><p class="baihua" data-label="注"><b class="red">辟，偏也</b>：朱熹注「辟，猶偏也」；辟（ㄆㄧˋ）通「僻」，偏頗、偏心。「之其所親愛而辟焉」：對自己親愛的人，心就會偏。</p></div>
 </section>
 
 <section class="slide" data-title="五辟（上）">
-  <header class="slide-head"><span class="kicker">第八章．述修身齊家</span><h2>「修身」之工夫：不受私意之影響</h2><span class="tag">辟即格也</span></header><div class="bi" style="flex:1;justify-content:center"><div class="b"><h4>一、之其所親愛而辟</h4><p>對自己親近或喜愛的人刻意呵護和照顧</p></div><div class="b"><h4>二、之其所賤惡而辟</h4><p>對自己輕視和討厭的人，無事也會動三分惱，如果有事，更是火氣過盛</p></div></div><p class="src-line">http://www.book853.com/show.aspx?id=1687&amp;cid=104&amp;page=9</p>
+  <header class="slide-head"><span class="kicker">第八章．述修身齊家</span><h2>「修身」之工夫：不受私意之影響</h2></header><div class="bi" style="flex:1;justify-content:center"><div class="b"><h4>一、之其所親愛而辟</h4><p>對自己親近或喜愛的人刻意呵護和照顧</p></div><div class="b"><h4>二、之其所賤惡而辟</h4><p>對自己輕視和討厭的人，無事也會動三分惱，如果有事，更是火氣過盛</p></div></div><p class="src-line">http://www.book853.com/show.aspx?id=1687&amp;cid=104&amp;page=9</p>
 </section>
 
 <section class="slide" data-title="五辟（下）">
@@ -512,12 +539,12 @@
   <header class="slide-head"><span class="kicker">第八章．述修身齊家</span><h2>本章結論</h2></header><div class="lead s"><p>親愛、賤惡、畏敬、哀矜、傲惰之心，</p><p>此五者乃後天人之常情，非先天之性，</p><p class="em" style="margin-top:0">不要因後天之情而影響先天之性。</p><p>蓋私欲、好惡會使心性偏離中道，</p><p>正己的功夫便做不到，則身不能修，</p><p>身不能修，家就不能齊。</p></div>
 </section>
 
-<section class="slide" data-title="第八章 隨堂練習一 五種偏">
-  <header class="slide-head"><span class="kicker">第八章．隨堂練習</span><h2>配對題：五種「辟」</h2><span class="tag">配對 5 題</span></header><div class="quiz-match no-advance"><p class="quiz-hint">先點題目，再點下方的答案；全部配好後按「對答案」，配錯的可以點一下重配。</p><div class="match-body"><div class="match-lefts"><button class="match-left" data-answer="a"><span class="who">親愛</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="b"><span class="who">賤惡</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="c"><span class="who">畏敬</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="d"><span class="who">哀矜</span><span class="slot">？</span><span class="fix"></span></button><button class="match-left" data-answer="e"><span class="who">敖惰</span><span class="slot">？</span><span class="fix"></span></button></div><div class="match-pool"><button class="match-chip" data-key="c">睜一隻眼、閉一隻眼</button><button class="match-chip" data-key="e">予以輕忽</button><button class="match-chip" data-key="a">刻意呵護和照顧</button><button class="match-chip" data-key="d">可能濫用好心</button><button class="match-chip" data-key="b">無事也會動三分惱</button></div></div><div class="quiz-bar"><button class="quiz-check primary">對答案</button><button class="quiz-reset">重來</button><span class="verdict"></span></div></div>
+<section class="slide" data-title="第八章 隨堂練習一 偏離中道">
+  <header class="slide-head"><span class="kicker">第八章．隨堂練習</span><h2>選擇題一</h2><span class="tag">4 選 1</span></header><div class="quiz-mc no-advance" data-answer="2"><p class="quiz-q">依本章結論，什麼會使心性「偏離中道」，讓正己的功夫做不到？</p><div class="quiz-options"><button class="quiz-opt"><span class="letter">A</span><span>讀經明理、親近善知識</span></button><button class="quiz-opt"><span class="letter">B</span><span>時時反省、觀照自心</span></button><button class="quiz-opt"><span class="letter">C</span><span>私欲與好惡之心</span></button><button class="quiz-opt"><span class="letter">D</span><span>孝順父母、友愛兄弟</span></button></div><div class="quiz-bar"><div class="feedback"><span class="verdict"></span><span class="explain">親愛、賤惡、畏敬、哀矜、敖惰是後天之情；私欲、好惡會使心性偏離中道，身就不能修，家就不能齊。</span></div><button class="quiz-reset">重新作答</button></div></div>
 </section>
 
 <section class="slide" data-title="第八章 隨堂練習二">
-  <header class="slide-head"><span class="kicker">第八章．隨堂練習</span><h2>選擇題</h2><span class="tag">4 選 1</span></header><div class="quiz-mc no-advance" data-answer="0"><p class="quiz-q">諺語「人莫知其子之惡，莫知其苗之碩」，想說明什麼？</p><div class="quiz-options"><button class="quiz-opt"><span class="letter">A</span><span>人被私愛與貪心遮蔽，看不清真相</span></button><button class="quiz-opt"><span class="letter">B</span><span>天下的孩子本性都是好的</span></button><button class="quiz-opt"><span class="letter">C</span><span>種田要勤勞，禾苗才會長大</span></button><button class="quiz-opt"><span class="letter">D</span><span>要多稱讚別人的孩子</span></button></div><div class="quiz-bar"><div class="feedback"><span class="verdict"></span><span class="explain">好而知其惡，惡而知其美者，天下鮮矣！身不脩，不可以齊其家。</span></div><button class="quiz-reset">重新作答</button></div></div>
+  <header class="slide-head"><span class="kicker">第八章．隨堂練習</span><h2>選擇題二</h2><span class="tag">4 選 1</span></header><div class="quiz-mc no-advance" data-answer="0"><p class="quiz-q">諺語「人莫知其子之惡，莫知其苗之碩」，想說明什麼？</p><div class="quiz-options"><button class="quiz-opt"><span class="letter">A</span><span>人被私愛與貪心遮蔽，看不清真相</span></button><button class="quiz-opt"><span class="letter">B</span><span>天下的孩子本性都是好的</span></button><button class="quiz-opt"><span class="letter">C</span><span>種田要勤勞，禾苗才會長大</span></button><button class="quiz-opt"><span class="letter">D</span><span>要多稱讚別人的孩子</span></button></div><div class="quiz-bar"><div class="feedback"><span class="verdict"></span><span class="explain">好而知其惡，惡而知其美者，天下鮮矣！身不脩，不可以齊其家。</span></div><button class="quiz-reset">重新作答</button></div></div>
 </section>
 
 <!-- ---------- 第九章 ---------- -->
@@ -543,16 +570,13 @@
 </section>
 
 <section class="slide" data-title="身教之重要">
-  <header class="slide-head"><span class="kicker">第九章．述齊家治國</span><h2>身教之重要</h2><span class="tag">堯舜之道</span></header><div class="flows"><div class="flow"><div class="node" style="min-width:220px">桀紂</div><span class="arr">→</span><div class="node soft" style="min-width:160px">暴</div><span class="arr">→</span><div class="node soft">人民 → 暴民</div></div><div class="flow"><div class="node key" style="min-width:220px">堯舜</div><span class="arr">→</span><div class="node soft" style="min-width:160px">仁</div><span class="arr">→</span><div class="node soft">人民 → 良民</div></div><p class="under">其所令反其所好，而民不從──所以要<span class="red" style="font-weight:900">以身作則</span>。</p><a class="video-link" style="align-self:center" href="https://www.youtube.com/results?search_query=Children+See+Children+Do" target="_blank" rel="noopener">▶ 影片：Children See, Children Do</a></div>
+  <header class="slide-head"><span class="kicker">第九章．述齊家治國</span><h2>身教之重要</h2><span class="tag">堯舜之道</span></header><div class="flows"><div class="flow"><div class="node" style="min-width:220px">桀紂</div><span class="arr">→</span><div class="node soft" style="min-width:160px">暴</div><span class="arr">→</span><div class="node soft">人民 → 暴民</div></div><div class="flow"><div class="node key" style="min-width:220px">堯舜</div><span class="arr">→</span><div class="node soft" style="min-width:160px">仁</div><span class="arr">→</span><div class="node soft">人民 → 良民</div></div><p class="under">其所令反其所好，而民不從──所以要<span class="red" style="font-weight:900">以身作則</span>。</p><a class="video-link" style="align-self:center" href="https://www.youtube.com/watch?v=jOrGsB4qG_w" target="_blank" rel="noopener">▶ 影片：Children See, Children Do</a></div>
 </section>
 
 <section class="slide" data-title="凡事反求諸己">
   <header class="slide-head"><span class="kicker">第九章．述齊家治國</span><h2>凡事反求諸己</h2><span class="tag">以身作則．推己及人．處處為他人設想</span></header><div class="chapter"><p class="yuanwen">君子有諸己，而後求諸人；<br>無諸己，而後非諸人。</p><p class="yuanwen m">所藏乎身不恕，而能喻諸人者，未之有也，<br>此謂身不修，不可以齊其家。</p><p class="under jade" style="font-weight:900;font-size:48px">修身必行忠恕之道．忠恕違道不遠</p></div>
 </section>
 
-<section class="slide" data-title="忠與恕">
-  <header class="slide-head"><span class="kicker">第九章．述齊家治國</span><h2>忠與恕</h2><span class="tag">忠字從心從中．恕字從心從如（真如）</span></header><div class="flows"><div class="zhongshu"><div class="card"><b>忠</b><span class="t">正己　<em>體（中、一）</em></span><p>盡己之性返於初，<br>仁之體</p></div><div class="card"><b>恕</b><span class="t">成人　<em>用（庸、貫）</em></span><p>推己之性以及人，<br>仁之用</p></div></div><p class="under">皆主於心，皆性之德，皆道也。<br><span class="red" style="font-weight:900">自己中心不立，而欲如人之心，未之有也。</span></p></div>
-</section>
 
 <section class="slide" data-title="第九章 本章結論">
   <header class="slide-head"><span class="kicker">第九章．述齊家治國</span><h2>本章結論</h2></header><div class="lead s"><p>一家之中，有父子、昆弟、夫婦之倫，祖孫、叔姪、姐妹、妯娌之誼，尊卑之序，長幼之別，</p><p class="red" style="font-weight:700">孝弟、忠信、禮讓、慈愛之道，皆不可忽。</p><p>推而及於僕役（外勞）、犬馬等，</p><p>皆各宜<span class="jade" style="font-weight:900">處之以禮，接之以誠，遇之以仁，待之以恕</span>，</p><p>使各得其所，而自樂其樂、利其利，此則齊家之大要也。</p></div>
@@ -577,7 +601,7 @@
 </section>
 
 <section class="slide" data-title="濟公活佛慈語：入大學之道">
-  <header class="slide-head"><span class="kicker">結語</span><h2>濟公活佛慈語</h2></header><div class="figwrap" style="grid-template-columns:auto 1fr auto"><img src="img/jigong.jpg" alt="濟公活佛" style="max-height:520px"><div class="statement" style="font-size:62px"><p>望眾修士，</p><p>終食之間不離道，</p><p>深之悟之，體之達之，</p><p class="red">方能入大學之道矣。</p></div><div style="display:flex;flex-direction:column;align-items:center;gap:20px"><img src="img/bamboo.png" alt="竹子" style="height:460px"><a class="video-link" style="align-self:center" href="https://www.youtube.com/results?search_query=%E7%9C%9F%E7%90%86%E6%B0%B8%E4%B8%8D%E6%9C%BD" target="_blank" rel="noopener">▶ 真理永不朽</a></div></div>
+  <header class="slide-head"><span class="kicker">結語</span><h2>濟公活佛慈語</h2></header><div class="figwrap" style="grid-template-columns:auto 1fr auto"><img src="img/jigong.jpg" alt="濟公活佛" style="max-height:520px"><div class="statement" style="font-size:62px"><p>望眾修士，</p><p>終食之間不離道，</p><p>深之悟之，體之達之，</p><p class="red">方能入大學之道矣。</p></div><div style="display:flex;flex-direction:column;align-items:center;gap:20px"><img src="img/bamboo.png" alt="竹子" style="height:460px"><a class="video-link" style="align-self:center" href="https://www.youtube.com/watch?v=k5Wx-D3010w" target="_blank" rel="noopener">▶ 善歌：真理永不朽</a></div></div>
 </section>
 
 <section class="slide bless" data-title="祝福" data-nofoot>
