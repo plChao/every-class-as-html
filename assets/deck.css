@@ -728,6 +728,83 @@ body {
 .match-chip:hover { background: var(--card); }
 .match-chip.used { opacity: .3; }
 
+/* 填空題：空格放在句子裡（沿用配對題的程式） */
+.quiz-match.fill .fill-text {
+  font-size: 60px;
+  font-weight: 600;
+  line-height: 2.1;
+  letter-spacing: .06em;
+}
+
+.quiz-match.fill .match-left {
+  display: inline-flex;
+  vertical-align: middle;
+  margin: 0 6px;
+  padding: 6px 10px;
+  font-size: 44px;
+}
+
+.quiz-match.fill .match-left .slot {
+  min-width: 5.2em;
+  text-align: center;
+  font-size: 42px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.quiz-match.fill .match-chip,
+.quiz-match.seq .match-chip { padding: 10px 30px; font-size: 38px; }
+
+/* 排序題：一格一格依序排好 */
+.quiz-match.seq .match-lefts {
+  grid-template-columns: repeat(var(--n, 8), 1fr);
+  gap: 0 44px;
+}
+
+.quiz-match.seq .match-left {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  padding: 16px 10px;
+  text-align: center;
+}
+
+.quiz-match.seq .match-left + .match-left::before {
+  content: "→";
+  position: absolute;
+  left: -40px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 36px;
+  color: var(--ink-soft);
+}
+
+.quiz-match.seq .match-left .who { font-family: var(--sans); font-size: 26px; }
+
+.quiz-match.seq .match-left .slot {
+  min-height: 76px;
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  font-size: 38px;
+  font-weight: 900;
+  color: var(--ink);
+}
+
+.quiz-match .group-labels {
+  display: grid;
+  grid-template-columns: repeat(var(--n, 8), 1fr);
+  gap: 0 44px;
+  font-family: var(--sans);
+  font-size: 28px;
+  text-align: center;
+  color: var(--ink-soft);
+}
+
+.quiz-match .group-labels span { grid-column: span var(--span, 1); padding-top: 10px; border-top: 3px solid var(--line); }
+
 /* 重點句 */
 .statement {
   flex: 1;
